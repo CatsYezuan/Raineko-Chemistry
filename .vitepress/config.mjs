@@ -161,7 +161,7 @@ export default withPwa(
         // 缓存文件
         globPatterns: ["**/*.{js,css,html,ico,png,jpg,jpeg,gif,svg}"],
         // 排除路径
-        navigateFallbackDenylist: [/^\/sitemap.xml$/, /^\/rss.xml$/, /^\/robots.txt$/],
+        navigateFallbackDenylist: [/^\/ion(?:[/?]|$)/, /^\/sitemap.xml$/, /^\/rss.xml$/, /^\/robots.txt$/],
       },
       manifest: {
         name: themeConfig.siteMeta.title,
